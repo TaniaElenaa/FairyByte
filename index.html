@@ -73,8 +73,8 @@ body.home{overflow:hidden}body.home #mubar{top:auto;bottom:calc(10px + env(safe-
 body.perfil .card{background:rgba(255,250,245,.34);box-shadow:none;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
 body.perfil #lobby{text-shadow:0 0 6px rgba(255,255,255,.9),0 0 2px rgba(255,255,255,.9)}
 body.perfil .lang{background:rgba(255,250,245,.55)}
-</style></head><body><div id="fondo" aria-hidden="true"></div><main>
-<button id="mu" aria-label="Música" aria-pressed="true">🎵</button>
+.sv textarea{width:100%;min-height:76px;border:3px solid var(--ink);border-radius:14px;padding:8px 10px;font:12px ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:#fff;resize:vertical;margin:8px 0}.sv hr{border:0;border-top:2px dashed rgba(59,53,82,.25);margin:14px 0}.sv .svm{min-height:1.4em;margin:6px 0 0}#mn{display:none;position:fixed;top:calc(8px + env(safe-area-inset-top,0px));left:10px;z-index:9;width:46px;height:46px;border-radius:50%;padding:0;font-size:22px}#lb,#mb{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));left:10px;z-index:9;padding:6px 14px;font-size:16px}#menu{padding-top:46px}#menu>p:first-child{margin:0}body.enmapa #top{margin-top:50px}body.perfil #mn,body.conmenu #mn{display:block}body.perfil #mubar,body.conmenu #mubar{left:56px}body.conmenu #setup{padding-top:34px}@keyframes rise{0%{opacity:0;transform:translateY(26px) scale(.95)}100%{opacity:1;transform:none}}#setup:not(.hide) h1{animation:pop .5s cubic-bezier(.2,.9,.3,1.3) both}#setup:not(.hide):not(.nofx) .card{animation:rise .55s cubic-bezier(.2,.9,.3,1.15) .1s both}#setup:not(.hide) #ty .ch{animation:pop .4s cubic-bezier(.2,.9,.3,1.3) .6s both}#setup:not(.hide) #ty .ch:nth-child(1){animation-delay:0.285s}#setup:not(.hide) #ty .ch:nth-child(2){animation-delay:0.320s}#setup:not(.hide) #ty .ch:nth-child(3){animation-delay:0.355s}#setup:not(.hide) #ty .ch:nth-child(4){animation-delay:0.390s}#setup:not(.hide) #ty .ch:nth-child(5){animation-delay:0.425s}#setup:not(.hide) #ty .ch:nth-child(6){animation-delay:0.460s}#setup:not(.hide) #ty .ch:nth-child(7){animation-delay:0.495s}#setup:not(.hide) #ty .ch:nth-child(8){animation-delay:0.530s}#setup:not(.hide) #ty .ch:nth-child(9){animation-delay:0.565s}#setup:not(.hide) #ty .ch:nth-child(10){animation-delay:0.600s}#setup:not(.hide) #ty .ch:nth-child(11){animation-delay:0.635s}#setup:not(.hide) #ty .ch:nth-child(12){animation-delay:0.670s}#setup:not(.hide) #ty .ch:nth-child(13){animation-delay:0.705s}#setup:not(.hide) #ty .ch:nth-child(14){animation-delay:0.740s}#setup:not(.hide) #ty .ch:nth-child(15){animation-delay:0.775s}#setup:not(.hide) #ty .ch:nth-child(16){animation-delay:0.810s}#setup:not(.hide) #ty .ch:nth-child(17){animation-delay:0.845s}#setup:not(.hide) #ty .ch:nth-child(18){animation-delay:0.880s}#setup:not(.hide) #ty .ch:nth-child(19){animation-delay:0.915s}#setup:not(.hide) #ty .ch:nth-child(20){animation-delay:0.950s}#setup:not(.hide) #ty .ch:nth-child(21){animation-delay:0.985s}#setup:not(.hide) #ty .ch:nth-child(22){animation-delay:1.020s}#setup:not(.hide) #ty .ch:nth-child(23){animation-delay:1.055s}#setup:not(.hide) #ty .ch:nth-child(24){animation-delay:1.090s}@media(prefers-reduced-motion:reduce){#setup:not(.hide) h1,#setup:not(.hide) .card,#setup:not(.hide) #ty .ch{animation:none}}</style></head><body><div id="fondo" aria-hidden="true"></div><main>
+<button id="mn" aria-label="Menú" title="Menú">☰</button><button id="mu" aria-label="Música" aria-pressed="true">🎵</button>
 <div id="mubar" role="button" tabindex="0">🎵 Toca cualquier parte para encender la música</div>
 <div id="top" class="hide"><span id="tv"></span><p id="msg" aria-live="polite"></p></div>
 
@@ -91,7 +91,8 @@ body.perfil .lang{background:rgba(255,250,245,.55)}
 <p>Elige tu personaje <small>(irás abriendo más personajes mientras aprendes)</small></p><div id="ty"></div>
 <p id="sh" aria-live="polite"></p>
 <p><button class="go" id="st">¡Empezar!</button></p>
-</div></section>
+</div>
+</section>
 
 <section id="lobby" class="hide c">
 <h1>Tu perfil</h1>
@@ -99,18 +100,25 @@ body.perfil .lang{background:rgba(255,250,245,.55)}
 <div class="card"><p id="nxc"></p><p id="tip"></p></div>
 <div class="row"><div class="card st"><b id="nok">0</b><br>Correctas</div><div class="card st"><b id="nbd">0</b><br>Incorrectas</div></div>
 <div class="card"><b>🏗️ Tus proyectos finales</b><div class="pj" id="pj"></div></div>
-<button class="lang" id="lh"><span style="font-size:30px">📚</span><span><b>Historial de preguntas correctas e incorrectas</b><br><small id="hc"></small></span><span>›</span></button>
-<p><button class="go" id="lp">¡Jugar!</button></p>
-<p><button id="lm">🗺️ Mapa de niveles</button></p></section>
+<p><button class="go" id="lp">¡Jugar!</button></p></section>
 
-<section id="hist" class="hide"><p><button id="hb">‹ Mi perfil</button></p><h2>Historial</h2><div class="row" id="hf"></div><div class="card" id="hl"></div></section>
+<section id="menu" class="hide c"><p><button id="mb">‹ Mi perfil</button></p><h1>☰ Menú</h1>
+<button class="lang" id="mmap"><span style="font-size:30px">🗺️</span><span><b>Mapa de niveles</b><br><small>Elige el nivel que quieres jugar</small></span><span>›</span></button>
+<button class="lang" id="lh"><span style="font-size:30px">📚</span><span><b>Historial de preguntas</b><br><small id="hc"></small></span><span>›</span></button>
+<button class="lang" id="mp"><span style="font-size:30px">💾</span><span><b>Guardar o cargar mi progreso</b><br><small>Saca tu código o carga tu perfil antiguo</small></span><span>›</span></button>
+<button class="lang" id="msal"><span style="font-size:30px">🚪</span><span><b>Salir</b><br><small>Volver al inicio del juego</small></span><span>›</span></button></section>
+
+<section id="prog" class="hide c"><p><button id="pb">‹ Menú</button></p><h1>💾 Mi progreso</h1><div class="card sv"></div></section>
+
+<section id="hist" class="hide"><p><button id="hb">‹ Menú</button></p><h2>Historial</h2><div class="row" id="hf"></div><div class="card" id="hl"></div></section>
 
 <section id="map" class="hide">
-<div class="card"><div id="rk"></div><div class="bar"><i id="xp"></i></div><p><button id="lb">‹ Mi perfil</button></p></div>
+<button id="lb">‹ Mi perfil</button>
+<div class="card"><div id="rk"></div><div class="bar"><i id="xp"></i></div></div>
 <div id="ls"></div><div id="lvinfo"></div></section>
 
 <section id="quiz" class="hide">
-<button id="bk">‹ Mapa</button>
+<button id="bk">‹ Atrás</button>
 <div class="card"><small id="gl"></small><h2 id="ti"></h2>
 <div id="sit" class="sit"></div><div id="goal"></div>
 <details id="rec"></details>
@@ -1851,18 +1859,20 @@ const nextLv=()=>{for(let n=1;n<=100;n++)if(!passedLv(n))return n;return 100};
 const av=m=>'<img class="'+(m||'')+'" src="'+IMG(S.t)+'" alt="Tu personaje">';
 const shuf=a=>mix(Math.random,a);
 
-function show(id){document.body.classList.toggle('perfil',id=='lobby');document.body.classList.toggle('home',id=='home');try{const reg=!!(S.name&&S.t>=0&&S.g);MU.set(id=='home'||(id=='setup'&&!reg)?'inicio':(id=='setup'?null:'perfil'))}catch(e){}for(const s of['home','setup','lobby','map','quiz','res','hist'])$(s).classList.toggle('hide',s!=id);$('top').classList.toggle('hide',!(id=='quiz'||id=='map'));window.scrollTo(0,0)}
+function show(id){document.body.classList.toggle('perfil',id=='lobby');document.body.classList.toggle('conmenu',id=='lobby'||id=='setup');document.body.classList.toggle('enmapa',id=='map');if(id=='menu'){const reg=!!(S.name&&S.t>=0&&S.g);$('mb').textContent=reg?'‹ Mi perfil':'‹ Volver';$('mmap').classList.toggle('hide',!reg)}document.body.classList.toggle('home',id=='home');try{const reg=!!(S.name&&S.t>=0&&S.g);MU.set(id=='home'||(id=='setup'&&!reg)?'inicio':(id=='setup'?null:'perfil'))}catch(e){}for(const s of['home','setup','lobby','menu','prog','map','quiz','res','hist'])$(s).classList.toggle('hide',s!=id);$('top').classList.toggle('hide',!(id=='quiz'||id=='map'));window.scrollTo(0,0)}
 function say(m,t){$('tv').innerHTML=av(m);$('tv').dataset.e=m=='h'?'💖':m=='s'?'💧':'';$('msg').textContent=t}
 const HP=['¡Genial, N! Lo lograste ✨','¡Eso es, N! Vas increíble 🌸','¡Bravo, N! Aprendes muy rápido 💖'],SD=['Cada error enseña algo, N. Mira para qué sirve cada cosa 💪','Buen intento, N. Abajo te explico qué pasó 🌈','Ánimo, N: de esta ya no te olvidas 🌟'];
 const pm=ok=>(ok?HP:SD)[Math.floor(Math.random()*3)].replace('N',S.name);
 const TIPS=['Equivocarte no es fallar: así aprende tu cerebro a programar 🧠','Lee el código en voz alta, línea por línea, antes de elegir 🔍','10 minutos al día valen más que 2 horas una vez por semana ⏰','Cuando falles, lee «para qué sirve» cada opción: ahí está la lección 💡','Todo programador empezó sin saber nada. ¡Tú ya empezaste! 🌱','Cada nivel es un ladrillo para tu calculadora, tu web, tu juego y tu IA 🧱','Descansa si te frustras: las ideas llegan con la mente tranquila ☕'];
 
 /* ---------- Personaje ---------- */
-function setup(){show('setup');paint(S.t);$('nm').value=S.name;$('st').textContent=S.name&&S.t>=0?'Guardar personaje':'¡Empezar!';
+function setup(){show('setup');const su=$('setup');su.classList.remove('nofx');clearTimeout(su._t);su._t=setTimeout(()=>su.classList.add('nofx'),1200);$('ty').dataset.set='';paint(S.t);$('nm').value=S.name;$('st').textContent=S.name&&S.t>=0?'Guardar personaje':'¡Empezar!';
  const gn=()=>{$('gn').innerHTML='';[['f','Chica'],['m','Chico']].forEach(([k,v])=>{const b=document.createElement('button');b.textContent=v;b.className=S.g==k?'on':'';b.onclick=()=>{S.g=k;gn();ty();paint(S.t)};$('gn').appendChild(b)})};
- const ty=()=>{$('ty').innerHTML='';(S.g=='m'?IMM:IMF).forEach((src,i)=>{const o=chOpen(i),b=document.createElement('button');b.className='ch'+(S.t==i?' on':'')+(o?'':' lock');b.setAttribute('aria-label',chName(i)+(o?'':' (bloqueado)'));
-  b.innerHTML='<img src="'+src+'" alt="">'+(o?'':'<span class="lk">🔒</span>')+'<span>'+esc(chName(i))+(o?'':'<br>Nivel '+CH[i].u)+'</span>';
-  b.onclick=()=>{if(!o){$('sh').textContent='🔒 Se abre cuando domines «'+LEVELS[CH[i].u].t+'» (nivel '+CH[i].u+').';return}$('sh').textContent='';S.t=i;paint(i);ty()};$('ty').appendChild(b)})};
+ const ty=()=>{const box=$('ty'),set=S.g=='m'?'m':'f';
+  if(box.dataset.set!==set){box.innerHTML='';box.dataset.set=set;(set=='m'?IMM:IMF).forEach((src,i)=>{const o=chOpen(i),b=document.createElement('button');b.className='ch'+(o?'':' lock');
+   b.innerHTML='<img src="'+src+'" alt="">'+(o?'':'<span class="lk">🔒</span>')+'<span class="cn"></span>';
+   b.onclick=()=>{if(!o){$('sh').textContent='🔒 Se abre cuando domines «'+LEVELS[CH[i].u].t+'» (nivel '+CH[i].u+').';return}$('sh').textContent='';S.t=i;paint(i);ty()};box.appendChild(b)})}
+  [...box.children].forEach((b,i)=>{const o=chOpen(i);b.classList.toggle('on',S.t==i);b.setAttribute('aria-label',chName(i)+(o?'':' (bloqueado)'));b.querySelector('.cn').innerHTML=esc(chName(i))+(o?'':'<br>Nivel '+CH[i].u)})};
  gn();ty()}
 $('st').onclick=()=>{const n=$('nm').value.trim();if(!n||!S.g||S.t<0){$('sh').textContent='Falta tu nombre, elegir chica o chico, o tu personaje 🌸';return}S.name=n;save();lobby()};
 
@@ -1998,7 +2008,90 @@ function hist(){show('hist');paint(S.t);$('hf').innerHTML='';[['all','Todas'],['
    (mine&&!h.ok?'<p>Elegiste: <b>'+esc(mine.t)+'</b>. '+esc(mine.sirve||'')+'</p>':'')+(good?'<p>Correcta: <b class="f">'+esc(good.t)+'</b>. '+esc(good.sirve||'')+'</p>':'')+(q.kind=='bug'?'<p>La línea con el error: <code>'+esc(q.lines[q.bad].t)+'</code>. '+esc(q.why)+'</p>':'')+(q.e?'<p>'+esc(q.e)+'</p>':'');$('hl').appendChild(d)})}
 
 /* ---------- Botones ---------- */
-$('bk').onclick=()=>{save();map()};$('lb').onclick=lobby;$('le').onclick=setup;$('lp').onclick=()=>{S.run?render():map()};$('lm').onclick=map;$('lh').onclick=hist;$('hb').onclick=lobby;$('rm').onclick=map;$('rpf').onclick=lobby;
+$('bk').onclick=()=>{save();lobby()};$('lb').onclick=lobby;$('le').onclick=setup;$('lp').onclick=()=>{S.run?render():startLevel(nextLv())};$('mmap').onclick=map;$('lh').onclick=hist;$('hb').onclick=()=>show('menu');$('mn').onclick=()=>show('menu');$('mb').onclick=()=>{S.name&&S.t>=0&&S.g?lobby():setup()};$('mp').onclick=()=>show('prog');$('msal').onclick=()=>{save();show('home')};$('pb').onclick=()=>show('menu');$('rm').onclick=map;$('rpf').onclick=lobby;
+
+/* ---------- Guardar y cargar progreso (para cambiar de celular) ---------- */
+(function(){
+const b64e=u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(s)};
+const b64d=t=>{const s=atob(t),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u};
+async function pipe(bytes,T){const st=new Blob([bytes]).stream().pipeThrough(new T('gzip'));return new Uint8Array(await new Response(st).arrayBuffer())}
+function pack(){
+ const nm=new TextEncoder().encode(S.name||''),b=[S.t&255,S.g=='f'?1:0,nm.length];
+ nm.forEach(x=>b.push(x));
+ const L=n=>Math.min(8,(S.lv[n]&&S.lv[n].best)|0);
+ let top=0;for(let n=1;n<=100;n++)if(L(n)>0)top=n;
+ for(let n=1;n<=top;n+=2)b.push(L(n)<<4|(n<top?L(n+1):0));
+ let k=0;b.forEach(x=>k=(k*31+x)&255);b.push(k);
+ return 'FB2-'+b64e(Uint8Array.from(b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+async function unpack(code){
+ const t=String(code||'').replace(/\s+/g,''),m2=/^FB2-([A-Za-z0-9_-]+)$/.exec(t);
+ if(m2){
+  let u;try{u=b64d(m2[1].replace(/-/g,'+').replace(/_/g,'/')+'==='.slice((m2[1].length+3)%4))}catch(e){u=null}
+  if(!u||u.length<5)throw new Error('El código está incompleto. Cópialo completo.');
+  const d=u.subarray(0,u.length-1);let k=0;d.forEach(x=>k=(k*31+x)&255);
+  if(k!=u[u.length-1])throw new Error('El código tiene un error. Cópialo otra vez completo.');
+  const len=d[2];if(3+len>d.length)throw new Error('El código está incompleto. Cópialo completo.');
+  const lv={};let n=1;
+  for(let i=3+len;i<d.length;i++){for(const v of[d[i]>>4,d[i]&15]){if(v>0&&n<=100)lv[n]={best:v,n:1,last:v};n++}}
+  return{name:new TextDecoder().decode(d.subarray(3,3+len)),g:d[1]?'f':'m',t:d[0],lv,h:[],run:null};
+ }
+ const m=/^(FB[01]):([A-Za-z0-9+\/=]+)$/.exec(String(code||'').replace(/\s+/g,''));
+ if(!m)throw new Error('El código no es válido. Copia el código completo: empieza con FB2-');
+ let u=b64d(m[2]);
+ if(m[1]=='FB1'){if(!window.DecompressionStream)throw new Error('Este navegador no puede abrir ese código. Actualiza Chrome o Safari e inténtalo otra vez.');u=await pipe(u,DecompressionStream)}
+ const o=JSON.parse(new TextDecoder().decode(u));
+ if(!o||o.app!='FairyByte'||!o.s||typeof o.s!='object')throw new Error('Ese código no es de FairyByte.');
+ return o.s;
+}
+function apply(s){
+ const n=Object.assign({name:'',g:'',t:-1,lv:{},h:[],run:null},s);
+ n.name=typeof n.name=='string'?n.name.slice(0,16):'';
+ if(n.g!='f'&&n.g!='m')n.g='';
+ if(!(n.t>=0&&n.t<IMF.length))n.t=-1;
+ const lv={};if(n.lv&&typeof n.lv=='object')for(const k in n.lv){const v=n.lv[k];if(+k>=1&&+k<=100&&v&&typeof v=='object')lv[k]=Object.assign({},v,{best:+v.best||0,n:+v.n||0})}
+ n.lv=lv;
+ n.h=Array.isArray(n.h)?n.h.filter(h=>h&&TID[h.id]&&typeof h.seed=='number'):[];
+ if(n.run&&!(n.run.plan&&n.run.plan.every&&n.run.plan.every(p=>TID[p.id])&&LEVELS[n.run.n]))n.run=null;
+ if(!n.name||n.t<0||!n.g)throw new Error('Ese progreso no tiene personaje guardado.');
+ S=n;save();lobby();
+}
+function mount(el){
+ const nuevo=el.classList.contains('sv-new');
+ el.innerHTML=(nuevo
+  ?'<b>📥 ¿Ya jugabas en otro celular?</b><p><small>Pega aquí tu código o abre tu archivo y sigue donde te quedaste.</small></p>'
+  :'<b>💾 Guarda tu progreso</b><p><small>Guarda tu personaje y tus niveles aquí y cárgalos en otro celular.</small></p>'
+   +'<div class="row"><button class="svc">📋 Copiar código</button><button class="svd">⬇️ Descargar archivo</button></div><hr>'
+   +'<p><small>¿Cambiaste de celular? Pega tu código o abre tu archivo.</small></p>')
+  +'<textarea rows="3" placeholder="Pega aquí tu código (empieza con FB2-)" aria-label="Código de progreso" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>'
+  +'<div class="row"><button class="go svl">Cargar progreso</button><button class="svf">📂 Abrir archivo</button></div>'
+  +'<input type="file" class="hide svi" accept=".txt,text/plain"><p class="svm" aria-live="polite"></p>';
+ const q=c=>el.querySelector(c),ta=q('textarea'),msg=q('.svm');
+ const say2=t=>{msg.textContent=t};
+ const guard=()=>!(S.name&&topPassed()>0)||confirm('Vas a reemplazar el progreso que tienes en este celular. ¿Seguro?');
+ const run=async code=>{try{const s=await unpack(code);if(!guard())return;apply(s)}catch(e){say2('⚠️ '+(e&&e.message?e.message:'No se pudo cargar.'))}};
+ if(!nuevo){
+  q('.svc').onclick=async()=>{
+   if(!S.name){say2('Primero crea tu personaje 🌸');return}
+   const code=await pack();
+   try{await navigator.clipboard.writeText(code);say2('✅ ¡Código copiado! Pégalo en WhatsApp o en tus notas.')}
+   catch(e){ta.value=code;ta.focus();ta.select();say2('Copia el código de la caja de abajo y guárdalo.')}
+  };
+  q('.svd').onclick=async()=>{
+   if(!S.name){say2('Primero crea tu personaje 🌸');return}
+   const code=await pack(),a=document.createElement('a');
+   a.href=URL.createObjectURL(new Blob([code],{type:'text/plain'}));
+   a.download='fairybyte-'+(S.name.replace(/[^\w-]+/g,'')||'progreso')+'.txt';
+   document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+   say2('✅ Archivo guardado. Envíatelo o guárdalo en tu nube.');
+  };
+ }
+ q('.svl').onclick=()=>{if(!ta.value.trim()){say2('Pega primero tu código 🌸');return}run(ta.value)};
+ q('.svf').onclick=()=>q('.svi').click();
+ q('.svi').onchange=e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>run(r.result);r.onerror=()=>say2('⚠️ No se pudo leer el archivo.');r.readAsText(f);e.target.value=''};
+}
+document.querySelectorAll('.sv').forEach(mount);
+})();
 
 /* ---------- Música y sonidos ---------- */
 // inicio = pantalla de inicio · perfil = perfil (y se mantiene mientras juegas). Los efectos de acierto/error se generan en el navegador.
